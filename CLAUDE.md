@@ -16,6 +16,9 @@ Read this before editing. Keep it updated when facts change.
   `#builds .samples-grid` (2 cols), `.lead-grid` (Leadership & Character, currently 6 cards).
   If adding/removing a card leaves a gap, rebalance (add a card, or change the column count).
 - Copy style: plain, specific, results-first. Don't invent numbers; ask Savanna for real metrics.
+- Write prose in full first-person sentences ("I built…", "Sparrow is…"). No sentence fragments or taglines like
+  "Proof I can…" / "A grounding experience: X without Y"; she finds them AI-sounding. Resume-style experience
+  bullets ("Own communications for…") and short labels/list items are fine.
 - Never publish internal/confidential employer details (internal event names, compensation or bonus timing).
 - This repo is public: keep this file free of anything private.
 - Don't put her email or other private contact details anywhere new. Calendly link already on the site is fine.
