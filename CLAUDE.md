@@ -13,7 +13,7 @@ Read this before editing. Keep it updated when facts change.
 ## Editing conventions
 - Check every visual change with Playwright screenshots at **1280px and 390px** widths; no horizontal scroll.
 - **Keep card grids balanced — no empty grey cells.** Grids: `.rn-grid` (3 cols; `#right-now` is 2×2),
-  `#builds .samples-grid` (2 cols), `.lead-grid` (Leadership & Character, currently 6 cards).
+  `#builds .samples-grid` (2 cols: 4 cards + 1 full-width `.sample-wide`), `.lead-grid` (Leadership & Character, currently 6 cards).
   If adding/removing a card leaves a gap, rebalance (add a card, or change the column count).
 - Copy style: plain, specific, results-first. Don't invent numbers; ask Savanna for real metrics.
 - Write prose in full first-person sentences ("I built…", "Sparrow is…"). No sentence fragments or taglines like
@@ -48,6 +48,15 @@ Read this before editing. Keep it updated when facts change.
 - Photos (professional, Nov 2026): `sparrow-stage.jpg` (pitching on stage, Builds card), `sparrow-group.jpg` +
   `sparrow-audience.jpg` (side by side in `.cs-gallery` in the case study; stacked on phones).
 - Site: first card in Builds, case study `#cs-sparrow`, top stat, marquee line.
+
+### Bridgeline — side project (Dec 2026)
+- Concept for a student network: alumni-hosted office visits in LA, Chicago, NYC; year-round events; 5 industry
+  tracks; membership tiers ($79 trip / $149 / $249 founding); 20-spot founding cohort. Not a real company.
+- Her role: brand + design system, built the desktop/mobile site with AI tools, business model.
+- Repo `smore-netizen/BridgeLine-`; live at https://smore-netizen.github.io/BridgeLine-/ .
+- Site: full-width last card in `#builds` (`.sample-card.sample-wide`, image left / text right), `bridgeline.jpg`
+  = homepage screenshot. The pages load Tailwind from cdn.tailwindcss.com, which this sandbox blocks; to
+  re-screenshot, build the CSS with tailwindcss@3 + the page's inline config and inject it via Playwright route.
 
 ### TapIn — her own company (NOT Vibes)
 - Founder. Consumer career platform. Selected for the **inaugural cohort of the Waves Innovation
