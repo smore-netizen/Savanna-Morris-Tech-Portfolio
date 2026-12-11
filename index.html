@@ -147,6 +147,8 @@ footer span{color:var(--gold)}
 #right-now .rn-grid{grid-template-columns:repeat(2,1fr)}
 .rn-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}.rn-links .sample-btn{margin-top:0}
 .cs-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.cs-gallery.single{grid-template-columns:1fr}
+.cs-gallery.single img{aspect-ratio:1200/560;object-position:center top}
 .cs-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--rule)}
 @media (max-width:700px){.cs-gallery{grid-template-columns:1fr}}
 .build-shot{display:block;width:100%;height:auto;aspect-ratio:1200/609;object-fit:cover;border:1px solid var(--rule)}
@@ -191,9 +193,6 @@ footer span{color:var(--gold)}
 .btn-resume{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--rule);color:var(--ink-60);font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:13px 28px;text-decoration:none;transition:all 0.2s;cursor:pointer}
 .btn-resume:hover{border-color:var(--ink);color:var(--ink)}
 .samples-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.sample-card.sample-wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.wide-body{display:flex;flex-direction:column;gap:20px;min-width:0}
-@media(max-width:900px){.sample-card.sample-wide{grid-template-columns:1fr;gap:20px}}
 .sample-card{background:var(--paper);padding:44px 40px;display:flex;flex-direction:column;gap:20px}
 .sample-co{font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
 .sample-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--ink);margin-bottom:14px;line-height:1.2}
@@ -427,18 +426,6 @@ footer span{color:var(--gold)}
       </div></div>
       <div class="sample-tags"><span class="tag">Firebase</span><span class="tag">GitHub Actions</span><span class="tag">PWA</span></div>
     </div>
-
-    <div class="sample-card sample-wide">
-      <img class="build-shot" src="bridgeline.jpg" alt="Bridgeline homepage: a night map of the US with a plane flying from Los Angeles to Chicago under the headline build your network now" loading="lazy" width="1200" height="683" style="object-position:center top"/>
-      <div class="wide-body">
-        <div class="sample-header"><div>
-          <div class="sample-co">Side project · Brand, website &amp; business model</div>
-          <div class="sample-title">Bridgeline</div>
-          <div class="sample-desc">Bridgeline is a concept for a student network that takes undergraduates on alumni-hosted office visits in Los Angeles, Chicago, and New York, with year-round events and five industry tracks. I created the brand and design system, built the desktop and mobile site with AI tools, and designed the business model, from three membership tiers to a 20-spot founding cohort.</div>
-        </div></div>
-        <div class="sample-tags"><span class="tag">Brand &amp; Design System</span><span class="tag">Responsive Web</span><span class="tag">Business Model</span><span class="tag">Built with AI</span></div>
-        <a href="https://smore-netizen.github.io/BridgeLine-/" target="_blank" rel="noopener" class="sample-btn">Visit the site →</a>
-      </div>
     </div>
 
   </div>
@@ -535,6 +522,30 @@ footer span{color:var(--gold)}
       </div>
     </div>
     <a href="Rappi_IPO_Strategy.pdf" target="_blank" class="sample-btn">View the deck →</a>
+  </div>
+  <div class="cs-card" id="cs-bridgeline">
+    <div class="cs-head">
+      <div class="sample-co">Entrepreneurship course · Pepperdine University · Team lead</div>
+      <div class="cs-title">Bridgeline: turning 20 student interviews into a networking product</div>
+    </div>
+    <div class="cs-gallery single">
+      <img src="bridgeline.jpg" alt="Bridgeline homepage: a night map of the US with a plane flying from Los Angeles to Chicago under the headline build your network now" loading="lazy" width="1200" height="683"/>
+    </div>
+    <div class="cs-cols">
+      <div>
+        <div class="cs-label">The challenge</div>
+        <p>In my Entrepreneurship class at Pepperdine, each of us pitched an original startup idea, then tested it through customer interviews to see which ideas were feasible enough to move forward. My idea was one of the ones that made it, and two classmates chose to join me, so <strong>I led a team of three</strong> to build it.</p>
+      </div>
+      <div>
+        <div class="cs-label">What I did</div>
+        <p>We interviewed <strong>about 20 students</strong>, and the problem was clear: college students struggle to build a professional network because they don't have the time, and their universities don't give them enough resources to do it. Bridgeline answers that with alumni-hosted office visits in Los Angeles, Chicago, and New York, year-round virtual events, and five industry tracks. I created the brand and design system, built the desktop and mobile site with AI tools, and designed the business model, from three membership tiers to a 20-spot founding cohort.</p>
+      </div>
+      <div>
+        <div class="cs-label">The result</div>
+        <p>We closed the class with a final presentation of Bridgeline, backed by a live website that walks through the trips, events, industry tracks, and founding-cohort pre-orders.</p>
+      </div>
+    </div>
+    <a href="https://smore-netizen.github.io/BridgeLine-/" target="_blank" rel="noopener" class="sample-btn">Visit the site →</a>
   </div>
   <div class="cs-card">
     <div class="cs-head">
