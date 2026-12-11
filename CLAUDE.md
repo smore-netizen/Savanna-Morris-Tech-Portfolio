@@ -49,6 +49,18 @@ Read this before editing. Keep it updated when facts change.
   `sparrow-audience.jpg` (side by side in `.cs-gallery` in the case study; stacked on phones).
 - Site: first card in Builds, case study `#cs-sparrow`, top stat, marquee line.
 
+### Bridgeline — Entrepreneurship class project, Pepperdine (Dec 2026)
+- Her original idea; passed the class's interview-based feasibility test; two classmates chose to join →
+  she led a team of 3. Interviewed ~20 students: students struggle to network (no time, too few university
+  resources). Ended with a final presentation. Not a real company.
+- Product: alumni-hosted office visits in LA, Chicago, NYC; year-round events; 5 industry tracks; tiers
+  ($79 trip / $149 / $249 founding); 20-spot founding cohort.
+- Her role: brand + design system, built the desktop/mobile site with AI tools, business model.
+- Repo `smore-netizen/BridgeLine-`; live at https://smore-netizen.github.io/BridgeLine-/ .
+- Site: case study `#cs-bridgeline` (after Rappi), image `bridgeline.jpg` (homepage screenshot) in
+  `.cs-gallery.single`. The pages load Tailwind from cdn.tailwindcss.com, which this sandbox blocks; to
+  re-screenshot, build the CSS with tailwindcss@3 + the page's inline config and inject it via Playwright route.
+
 ### TapIn — her own company (NOT Vibes)
 - Founder. Consumer career platform. Selected for the **inaugural cohort of the Waves Innovation
   Accelerator — one of 10 startups chosen from 100+ applicants**.
