@@ -12,7 +12,7 @@ Read this before editing. Keep it updated when facts change.
 
 ## Editing conventions
 - Check every visual change with Playwright screenshots at **1280px and 390px** widths; no horizontal scroll.
-- **Keep card grids balanced — no empty grey cells.** Grids: `.rn-grid` (3 cols; `#right-now` is 3 cards, 1 row),
+- **Keep card grids balanced — no empty grey cells.** Grids: `.rn-grid` (3 cols; `#right-now` is 2×2: workshop, AI agents, TapIn, Cloudera),
   `#builds .samples-grid` (2 cols), `.lead-grid` (Leadership & Character, currently 6 cards).
   If adding/removing a card leaves a gap, rebalance (add a card, or change the column count).
 - Copy style: plain, specific, results-first. Don't invent numbers; ask Savanna for real metrics.
@@ -84,17 +84,19 @@ Read this before editing. Keep it updated when facts change.
 ### Service Leadership Capstone — North Hollywood Interfaith Food Pantry (NHIFP), Aug–Dec 2026 (DONE)
 - Team lead/manager of a 5-person student team ("5 by 5 Consulting"). Don't name teammates or the client's
   staff on the site. Pantry: est. 1983, 1,000+ neighbors served weekly.
-- Gaps found: paper-only sign-in and cards; staff lack time and bandwidth for fundraising/outreach.
-- Delivered 6 tools: Google Sheets tracker (Communications / Operations / Financial grants & business
-  partnerships; 40+ grants, 30+ donors), PR packet (~10 templates: emails, flyers, gala, thank-you notes),
-  voice & style guide, weekend volunteer calendar, sign-in & ID recommendation, job postings (Director under
-  the Board; unpaid interns). Biweekly client meetings Sep 11 – Dec 11. Final presentation to the president + a
-  board member.
+- Methodology: 10 interviews (NHIFP board + Pepperdine staff), 2 site visits over 3 months, media audit
+  (NHIFP + competitor websites/Instagram), 5 books analyzed, 16-person focus group with younger volunteers.
+- Findings: board stretched thin, aging volunteers, paper check-in → lost cards/errors, no one owns grants/outreach.
+- Delivered 5 tools (final deck): Google Sheets outreach & fundraising tracker (Communications / Operations /
+  Finance tabs; 40+ grants, 30+ donors), PR packet (~10 templates), branding & voice guide, sign-in & ID plan
+  (shift staffing, digital client tracking, thermal ID printers), job postings (Director; student interns).
+  Plus a 9-month implementation timeline. Biweekly client meetings Sep 11 – Dec 11. Final presentation to the
+  president + a board member.
 - Her own work: managed team, built slide/report templates, edited everything, submitted; built the
   Communications tab; did the sign-in & ID recommendation alone.
 - Client quote: "We can implement these right away. These are exactly what we need." Professor: "phenomenal".
-- Site: Experience entry, case study `#cs-nhifp` (after Bridgeline). Removed from Right Now, which is now
-  3 cards in one row (`#right-now .rn-grid` 3 cols).
+- Site: Experience entry, case study `#cs-nhifp` (after Bridgeline, image `nhifp-methodology.jpg`).
+  LinkedIn: company = the pantry, employment type = Contract.
 
 ### Student Programming Board
 - Harry Potter-themed late-night event (Nov 7, 2026): $15,000 budget, 390+ attendees; negotiated vendor
