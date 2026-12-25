@@ -104,7 +104,7 @@ Read this before editing. Keep it updated when facts change.
   pricing, coordinated logistics, delegated roles, adapted through 30 mph winds.
 - Still co-managing a major annual event (13% of Campus Life budget) — ask for results when done.
 
-### Cloudera — Acting Co-Lead, Internal Communications (Oct 2026 – Feb 2027)
+### Cloudera — Acting Co-Lead, Internal Communications and Social Impact (Oct 2026 – Mar 2027)
 - Site version condensed to 4 bullets (five launches, newsletters/templates, Cloudera Conversations,
   EVOLVE reporting + partner spotlights + impact report). Wanted: a real metric (e.g., open rates).
 
