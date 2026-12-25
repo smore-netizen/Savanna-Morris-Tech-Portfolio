@@ -95,7 +95,8 @@ Read this before editing. Keep it updated when facts change.
 - Her own work: managed team, built slide/report templates, edited everything, submitted; built the
   Communications tab; did the sign-in & ID recommendation alone.
 - Client quote: "We can implement these right away. These are exactly what we need." Professor: "phenomenal".
-- Site: Experience entry, case study `#cs-nhifp` (after Bridgeline, image `nhifp-methodology.jpg`).
+- Site: Experience entry, case study `#cs-nhifp` (after Bridgeline; `.cs-gallery.pair` = `nhifp-team.jpg` team
+  photo + `nhifp-methodology.jpg`).
   LinkedIn: company = the pantry, employment type = Contract.
 
 ### Student Programming Board
@@ -115,5 +116,6 @@ Read this before editing. Keep it updated when facts change.
 - ruthAI repo going public → add code/live link. App screenshot could replace the stage photo on the Builds card.
 - (Done: professional hackathon photos added.)
 - Cloudera acting co-lead metrics; Vibes beta/business-model milestones.
-- Resume: `Savanna_Morris_Resume.pdf` (1 page, Nov 2026; made from her Word file with LibreOffice,
-  LinkedIn/GitHub/Portfolio links added). It calls TapIn "Stealth Startup". Linked from the Download Resume button.
+- Resume: `Savanna_Morris_Resume.pdf` (1 page, Dec 2026; her Word file exported with LibreOffice, which ran
+  to 2 pages, so a few bullets were trimmed to fit). Includes NHIFP + Cloudera acting co-lead bullets. Calls
+  TapIn "Stealth Startup". Intranet revamp kept vague until announced. Linked from the Download Resume button.
